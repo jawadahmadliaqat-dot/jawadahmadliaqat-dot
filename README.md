@@ -16,7 +16,7 @@ resolved. Click "Explanation" to read how I found it.
 | nbconvert | Stored XSS via Mermaid | [GHSA-5j5r-362v-cxq3](https://github.com/advisories/GHSA-5j5r-362v-cxq3) | **Resolved — fixed in 7.18.0** | [Read](https://github.com/jawadahmadliaqat-dot/jawad-security-research/blob/main/nbconvert-mermaid-stored-xss.md) |
 | Envoy | Connection-limit underflow | [envoyproxy/envoy #50320](https://github.com/envoyproxy/envoy/issues/50320) | Maintainer validated, fix in progress | [Read](https://github.com/jawadahmadliaqat-dot/jawad-security-research/blob/main/envoy-connection-limit-underflow.md) |
 | ModSecurity CRS | PL1 detection gap | [coreruleset/coreruleset #5014](https://github.com/coreruleset/coreruleset/issues/5014) | Maintainer accepted, fix planned | [Read](https://github.com/jawadahmadliaqat-dot/jawad-security-research/blob/main/modsecurity-crs-pl1-detection-gap.md) |
-| WP Webhooks | Hash disclosure | Vendor report | Vendor validated, fix in next update | [Read](https://github.com/jawadahmadliaqat-dot/jawad-security-research/blob/main/wp-webhooks-hash-disclosure.md) |
+| WP Webhooks | Hash disclosure | [Vendor changelog](https://wp-webhooks.com/changelog/) | Resolved — fixed in 3.5.3 and Automator 6.3.8, reporter credit | [Read](https://github.com/jawadahmadliaqat-dot/jawad-security-research/blob/main/wp-webhooks-hash-disclosure.md) |
 
 Full portfolio with explanations:
 [jawad-security-research](https://github.com/jawadahmadliaqat-dot/jawad-security-research)
